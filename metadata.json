@@ -1,0 +1,6 @@
+{
+  "name": "Guinée Livres",
+  "description": "Plate-forme éducative moderne pour la Guinée : bibliothèque numérique, espaces élève et enseignant, tuteur IA Gemini et quiz d'évaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
